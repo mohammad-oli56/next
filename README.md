@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Next.js 15 Product Management App
+
+A simple Next.js 15 application with public and protected pages using **NextAuth.js** for authentication. Users can view a landing page, explore products, and add new products after logging in.
+
+---
+
+## Table of Contents
+
+- [Features](#features)  
+- [Technologies](#technologies)  
+- [Getting Started](#getting-started)  
+- [Project Structure](#project-structure)  
+- [Authentication](#authentication)  
+- [API / Backend](#api--backend)  
+- [Optional Enhancements](#optional-enhancements)  
+
+---
+
+## Features
+
+### 1. Landing Page (`/`)
+- Includes **Navbar**, **Hero**, **Product Highlights**, **Footer**  
+- Navigation to **Login** and **Products** pages  
+- Publicly accessible (no authentication required)
+
+### 2. Login (`/login`)
+- Implemented using **NextAuth.js**  
+- Supports social login (e.g., Google) or credential login  
+- Redirects to `/products` after successful login
+
+### 3. Product List Page (`/products`)
+- Publicly accessible  
+- Fetches a list of products from a mock backend or JSON file  
+- Each product displays:
+  - Name
+  - Description
+  - Price
+  - Details button linking to product details
+
+### 4. Product Details Page (`/products/[id]`)
+- Displays full details of a single product  
+- Publicly accessible
+
+### 5. Protected Page: Add Product (`/dashboard/add-product`)
+- Only accessible to authenticated users  
+- Form to add a new product  
+- Stores product data in a database  
+- Redirects unauthenticated users to `/login`
+
+---
+
+## Technologies
+
+- **Next.js 15** (App Router)  
+- **NextAuth.js** for authentication  
+- **Route Handlers** (`/api`) for backend or Express.js for product management  
+- Optional: Tailwind CSS, Toast notifications, Dark/Light theme
+
+---
 
 ## Getting Started
 
-First, run the development server:
-
+1. **Clone the repository**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/your-username/nextjs-product-app.git
+cd nextjs-product-app

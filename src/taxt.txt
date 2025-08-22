@@ -1,0 +1,35 @@
+// setLoading(true);
+
+    // try {
+    //   const res = await fetch("/api/products", {
+    //     method: "POST",
+    //     headers: { "Content-Type": "application/json" },
+    //     body: JSON.stringify({
+    //       ...formData,
+    //       price: parseFloat(formData.price),
+    //       ingredients: formData.ingredients.split(",").map(i => i.trim()),
+    //     }),
+    //   });
+
+    //   if (res.ok) {
+    //     setMessage("Product added successfully ✅");
+    //     // Clear form
+    //     setFormData({
+    //       name: "",
+    //       brand: "",
+    //       description: "",
+    //       usage: "",
+    //       weight: "",
+    //       price: "",
+    //       manufactureDate: "",
+    //       expiryDate: "",
+    //       image: "",
+    //       ingredients: "",
+    //     });
+    //   } else {
+    //     setMessage("Failed to add product ❌");
+    //   }
+    // } catch (err) {
+    //   console.error(err);
+    //   setMessage("Error occurred ❌");
+    // }
